@@ -31,6 +31,7 @@ I started in industrial design and 3D visualization, moved into brand and market
 
 - 🔬 **[local-ocr-bench](https://github.com/albertyu647/local-ocr-bench)** - this month's new open OCR models benchmarked on a MacBook (MLX) and an RTX 3060 Ti (vLLM on native Windows), down to 0.5 s per page with diagrams, plus a scan-to-clean-PDF pipeline
 - 🎙️ **[yaptype](https://github.com/albertyu647/yaptype)** - hold fn and talk, and words appear live in the text box you're typing in, final text 0.24 s after you let go, all on your Mac
+- ⌨️ **[chordtype](https://github.com/albertyu647/chordtype)** - hold d, r, g, n at once and "dragon" appears, tuned on my own keystroke timing to 55 of 58 words right in a live test
 
 ### Marketing tools
 
